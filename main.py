@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Invent a Word We Need — writes one coined word + definition to /output/entry.txt.
 
-Entry: "updatigue (n.) — the weariness of updating an app that worked fine
-yesterday and works worse today." (99 characters, one line, UTF-8.)
+Entry: "doomnesia (n.) — opening your phone to do one thing and forgetting
+what it was before the screen lights up." (110 characters, one line, UTF-8.)
 """
 
 import os
 import sys
 
-ENTRY = "updatigue (n.) — the weariness of updating an app that worked fine yesterday and works worse today."
+ENTRY = "doomnesia (n.) — opening your phone to do one thing and forgetting what it was before the screen lights up."
 MAX_CHARS = 140
 
 
